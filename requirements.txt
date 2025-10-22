@@ -1,0 +1,4 @@
+pygame
+itertools
+random
+sys
